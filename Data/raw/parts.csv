@@ -1,0 +1,101 @@
+part_id,part_name,category,unit_cost,preferred_supplier_id,lead_time_days,pack_size
+PART001,Industrial Part 001,Mechanical,1112.19,SUP013,30,25
+PART002,Industrial Part 002,Hydraulics,2072.22,SUP006,12,1
+PART003,Industrial Part 003,Hydraulics,4274.35,SUP013,8,5
+PART004,Industrial Part 004,Electrical,1208.0,SUP011,17,5
+PART005,Industrial Part 005,Mechanical,338.6,SUP019,18,25
+PART006,Industrial Part 006,Raw Material,1442.85,SUP006,22,1
+PART007,Industrial Part 007,Electronics,1503.29,SUP020,13,10
+PART008,Industrial Part 008,Raw Material,3326.49,SUP019,29,20
+PART009,Industrial Part 009,Hydraulics,2807.31,SUP004,18,20
+PART010,Industrial Part 010,Hydraulics,3930.3,SUP004,12,25
+PART011,Industrial Part 011,Hydraulics,3338.35,SUP011,29,25
+PART012,Industrial Part 012,Mechanical,2061.61,SUP001,29,10
+PART013,Industrial Part 013,Electrical,4079.4,SUP006,17,25
+PART014,Industrial Part 014,Electronics,876.52,SUP009,5,5
+PART015,Industrial Part 015,Electronics,162.42,SUP020,20,50
+PART016,Industrial Part 016,Mechanical,495.74,SUP020,19,20
+PART017,Industrial Part 017,Electronics,3625.68,SUP004,8,25
+PART018,Industrial Part 018,Mechanical,2336.29,SUP018,21,50
+PART019,Industrial Part 019,Hydraulics,848.3,SUP002,26,25
+PART020,Industrial Part 020,Hydraulics,2530.17,SUP015,7,50
+PART021,Industrial Part 021,Raw Material,803.94,SUP017,23,20
+PART022,Industrial Part 022,Hydraulics,3496.79,SUP018,8,1
+PART023,Industrial Part 023,Electrical,2258.47,SUP005,24,10
+PART024,Industrial Part 024,Raw Material,1936.06,SUP018,15,5
+PART025,Industrial Part 025,Electronics,1542.48,SUP003,5,50
+PART026,Industrial Part 026,Electrical,3169.9,SUP011,30,5
+PART027,Industrial Part 027,Raw Material,1840.97,SUP010,9,5
+PART028,Industrial Part 028,Electrical,483.87,SUP007,20,5
+PART029,Industrial Part 029,Mechanical,634.13,SUP001,9,20
+PART030,Industrial Part 030,Electronics,4811.39,SUP016,29,20
+PART031,Industrial Part 031,Hydraulics,4547.47,SUP007,24,50
+PART032,Industrial Part 032,Mechanical,3513.55,SUP014,25,10
+PART033,Industrial Part 033,Electronics,1366.06,SUP009,16,5
+PART034,Industrial Part 034,Mechanical,4847.42,SUP008,17,1
+PART035,Industrial Part 035,Hydraulics,3904.82,SUP018,21,1
+PART036,Industrial Part 036,Electronics,3598.61,SUP002,25,10
+PART037,Industrial Part 037,Electrical,2274.34,SUP015,27,50
+PART038,Industrial Part 038,Electrical,1397.6,SUP015,5,20
+PART039,Industrial Part 039,Electronics,527.14,SUP008,22,50
+PART040,Industrial Part 040,Hydraulics,4517.88,SUP006,7,1
+PART041,Industrial Part 041,Raw Material,2306.09,SUP001,12,1
+PART042,Industrial Part 042,Electronics,1051.7,SUP019,26,50
+PART043,Industrial Part 043,Mechanical,1564.49,SUP019,11,1
+PART044,Industrial Part 044,Raw Material,2917.14,SUP005,25,1
+PART045,Industrial Part 045,Hydraulics,925.03,SUP001,17,10
+PART046,Industrial Part 046,Hydraulics,4290.24,SUP003,11,50
+PART047,Industrial Part 047,Mechanical,3804.67,SUP002,13,25
+PART048,Industrial Part 048,Electrical,3611.34,SUP017,18,1
+PART049,Industrial Part 049,Hydraulics,2188.86,SUP018,24,50
+PART050,Industrial Part 050,Raw Material,3155.18,SUP004,20,50
+PART051,Industrial Part 051,Electronics,2941.28,SUP015,29,25
+PART052,Industrial Part 052,Raw Material,3266.74,SUP004,27,50
+PART053,Industrial Part 053,Raw Material,468.0,SUP008,24,5
+PART054,Industrial Part 054,Electrical,2108.25,SUP012,20,50
+PART055,Industrial Part 055,Raw Material,255.99,SUP015,12,5
+PART056,Industrial Part 056,Electrical,2495.25,SUP018,15,25
+PART057,Industrial Part 057,Electrical,1682.81,SUP001,8,20
+PART058,Industrial Part 058,Hydraulics,765.39,SUP004,14,25
+PART059,Industrial Part 059,Hydraulics,561.84,SUP006,29,20
+PART060,Industrial Part 060,Mechanical,2958.84,SUP007,16,20
+PART061,Industrial Part 061,Raw Material,894.44,SUP020,7,20
+PART062,Industrial Part 062,Mechanical,4629.34,SUP016,21,25
+PART063,Industrial Part 063,Raw Material,2926.25,SUP007,30,25
+PART064,Industrial Part 064,Mechanical,1767.01,SUP020,27,1
+PART065,Industrial Part 065,Hydraulics,2975.03,SUP010,12,25
+PART066,Industrial Part 066,Hydraulics,162.88,SUP011,16,20
+PART067,Industrial Part 067,Hydraulics,4794.87,SUP009,18,5
+PART068,Industrial Part 068,Hydraulics,2437.4,SUP003,11,20
+PART069,Industrial Part 069,Electronics,3924.54,SUP019,11,50
+PART070,Industrial Part 070,Hydraulics,459.51,SUP001,11,50
+PART071,Industrial Part 071,Electrical,2458.96,SUP004,30,50
+PART072,Industrial Part 072,Hydraulics,2479.0,SUP005,24,10
+PART073,Industrial Part 073,Electronics,4692.24,SUP006,26,25
+PART074,Industrial Part 074,Electronics,2880.05,SUP003,26,10
+PART075,Industrial Part 075,Electronics,2393.77,SUP001,29,25
+PART076,Industrial Part 076,Electronics,1371.53,SUP014,7,20
+PART077,Industrial Part 077,Mechanical,1691.27,SUP020,27,5
+PART078,Industrial Part 078,Mechanical,2627.33,SUP003,6,5
+PART079,Industrial Part 079,Electrical,2222.61,SUP006,17,1
+PART080,Industrial Part 080,Mechanical,156.98,SUP011,20,1
+PART081,Industrial Part 081,Electronics,4140.15,SUP019,14,10
+PART082,Industrial Part 082,Hydraulics,4486.0,SUP014,8,10
+PART083,Industrial Part 083,Hydraulics,744.23,SUP016,9,1
+PART084,Industrial Part 084,Electronics,2792.48,SUP012,26,10
+PART085,Industrial Part 085,Raw Material,587.45,SUP009,13,20
+PART086,Industrial Part 086,Electronics,3377.59,SUP004,13,5
+PART087,Industrial Part 087,Mechanical,1442.11,SUP018,29,10
+PART088,Industrial Part 088,Hydraulics,3314.14,SUP017,8,10
+PART089,Industrial Part 089,Electronics,3648.62,SUP001,28,20
+PART090,Industrial Part 090,Hydraulics,3854.81,SUP015,28,10
+PART091,Industrial Part 091,Electronics,583.32,SUP002,20,25
+PART092,Industrial Part 092,Electronics,4584.26,SUP015,9,5
+PART093,Industrial Part 093,Mechanical,1189.56,SUP017,9,10
+PART094,Industrial Part 094,Electronics,235.19,SUP003,12,10
+PART095,Industrial Part 095,Hydraulics,2796.52,SUP009,20,5
+PART096,Industrial Part 096,Electrical,1886.07,SUP003,8,25
+PART097,Industrial Part 097,Hydraulics,4157.46,SUP012,16,5
+PART098,Industrial Part 098,Mechanical,4050.84,SUP019,8,5
+PART099,Industrial Part 099,Electrical,1619.84,SUP002,19,25
+PART100,Industrial Part 100,Electronics,4766.85,SUP008,5,50

@@ -1,0 +1,6 @@
+category,total_orders,total_ordered,total_shipped,unfulfilled_qty,fill_rate
+Hydraulics,322,32056,28856,3200,90.02
+Electronics,296,28386,25621,2765,90.26
+Raw Material,167,15604,13377,2227,85.73
+Mechanical,231,22485,20685,1800,91.99
+Electrical,184,18263,16591,1672,90.84

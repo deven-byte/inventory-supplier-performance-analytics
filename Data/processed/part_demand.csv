@@ -1,0 +1,101 @@
+part_id,total_orders,total_ordered,total_shipped,unfulfilled_qty,fill_rate,part_name,category
+PART033,15,1747,1324,423,75.79,Industrial Part 033,Electronics
+PART045,14,1399,977,422,69.84,Industrial Part 045,Hydraulics
+PART061,7,722,302,420,41.83,Industrial Part 061,Raw Material
+PART023,13,1091,712,379,65.26,Industrial Part 023,Electrical
+PART053,14,1685,1338,347,79.41,Industrial Part 053,Raw Material
+PART098,10,1067,790,277,74.04,Industrial Part 098,Mechanical
+PART025,19,2103,1828,275,86.92,Industrial Part 025,Electronics
+PART020,20,2543,2290,253,90.05,Industrial Part 020,Hydraulics
+PART011,16,1555,1304,251,83.86,Industrial Part 011,Hydraulics
+PART050,11,1066,838,228,78.61,Industrial Part 050,Raw Material
+PART019,12,1259,1034,225,82.13,Industrial Part 019,Hydraulics
+PART018,14,1415,1208,207,85.37,Industrial Part 018,Mechanical
+PART041,15,1377,1172,205,85.11,Industrial Part 041,Raw Material
+PART085,20,2152,1951,201,90.66,Industrial Part 085,Raw Material
+PART044,10,634,435,199,68.61,Industrial Part 044,Raw Material
+PART084,10,1176,982,194,83.5,Industrial Part 084,Electronics
+PART054,20,2488,2301,187,92.48,Industrial Part 054,Electrical
+PART040,8,906,721,185,79.58,Industrial Part 040,Hydraulics
+PART015,14,1331,1147,184,86.18,Industrial Part 015,Electronics
+PART013,17,1660,1479,181,89.1,Industrial Part 013,Electrical
+PART027,8,605,427,178,70.58,Industrial Part 027,Raw Material
+PART060,9,1048,881,167,84.06,Industrial Part 060,Mechanical
+PART081,12,1128,962,166,85.28,Industrial Part 081,Electronics
+PART097,7,812,649,163,79.93,Industrial Part 097,Hydraulics
+PART004,12,1512,1352,160,89.42,Industrial Part 004,Electrical
+PART093,16,1614,1457,157,90.27,Industrial Part 093,Mechanical
+PART058,11,903,750,153,83.06,Industrial Part 058,Hydraulics
+PART073,17,1569,1418,151,90.38,Industrial Part 073,Electronics
+PART009,15,1402,1254,148,89.44,Industrial Part 009,Hydraulics
+PART089,13,1446,1299,147,89.83,Industrial Part 089,Electronics
+PART059,11,848,701,147,82.67,Industrial Part 059,Hydraulics
+PART094,18,1738,1594,144,91.71,Industrial Part 094,Electronics
+PART083,9,828,688,140,83.09,Industrial Part 083,Hydraulics
+PART066,13,949,815,134,85.88,Industrial Part 066,Hydraulics
+PART082,11,962,830,132,86.28,Industrial Part 082,Hydraulics
+PART017,9,1179,1054,125,89.4,Industrial Part 017,Electronics
+PART049,10,1166,1043,123,89.45,Industrial Part 049,Hydraulics
+PART051,13,1162,1039,123,89.41,Industrial Part 051,Electronics
+PART014,7,627,507,120,80.86,Industrial Part 014,Electronics
+PART096,8,913,794,119,86.97,Industrial Part 096,Electrical
+PART032,14,1108,990,118,89.35,Industrial Part 032,Mechanical
+PART072,15,1606,1490,116,92.78,Industrial Part 072,Hydraulics
+PART095,9,916,802,114,87.55,Industrial Part 095,Hydraulics
+PART038,12,1025,912,113,88.98,Industrial Part 038,Electrical
+PART092,15,1406,1294,112,92.03,Industrial Part 092,Electronics
+PART005,10,1166,1055,111,90.48,Industrial Part 005,Mechanical
+PART074,9,685,574,111,83.8,Industrial Part 074,Electronics
+PART063,10,1166,1056,110,90.57,Industrial Part 063,Raw Material
+PART071,12,1150,1049,101,91.22,Industrial Part 071,Electrical
+PART075,13,1326,1226,100,92.46,Industrial Part 075,Electronics
+PART001,6,416,318,98,76.44,Industrial Part 001,Mechanical
+PART062,13,1477,1380,97,93.43,Industrial Part 062,Mechanical
+PART055,15,1301,1206,95,92.7,Industrial Part 055,Raw Material
+PART077,15,1463,1369,94,93.57,Industrial Part 077,Mechanical
+PART008,13,1163,1071,92,92.09,Industrial Part 008,Raw Material
+PART048,14,1193,1107,86,92.79,Industrial Part 048,Electrical
+PART046,14,1394,1309,85,93.9,Industrial Part 046,Hydraulics
+PART034,11,1083,1002,81,92.52,Industrial Part 034,Mechanical
+PART026,16,1445,1367,78,94.6,Industrial Part 026,Electrical
+PART099,8,778,700,78,89.97,Industrial Part 099,Electrical
+PART039,14,1473,1396,77,94.77,Industrial Part 039,Electronics
+PART035,15,1364,1291,73,94.65,Industrial Part 035,Hydraulics
+PART029,22,1886,1818,68,96.39,Industrial Part 029,Mechanical
+PART078,10,1271,1206,65,94.89,Industrial Part 078,Mechanical
+PART064,7,565,501,64,88.67,Industrial Part 064,Mechanical
+PART069,9,855,792,63,92.63,Industrial Part 069,Electronics
+PART036,11,821,762,59,92.81,Industrial Part 036,Electronics
+PART016,15,1449,1393,56,96.14,Industrial Part 016,Mechanical
+PART043,17,1251,1196,55,95.6,Industrial Part 043,Mechanical
+PART056,14,1200,1146,54,95.5,Industrial Part 056,Electrical
+PART022,10,691,637,54,92.19,Industrial Part 022,Hydraulics
+PART021,14,1082,1032,50,95.38,Industrial Part 021,Raw Material
+PART031,12,969,920,49,94.94,Industrial Part 031,Hydraulics
+PART090,10,1030,983,47,95.44,Industrial Part 090,Hydraulics
+PART037,7,715,668,47,93.43,Industrial Part 037,Electrical
+PART052,7,590,544,46,92.2,Industrial Part 052,Raw Material
+PART002,9,1121,1076,45,95.99,Industrial Part 002,Hydraulics
+PART042,12,829,785,44,94.69,Industrial Part 042,Electronics
+PART086,13,1014,971,43,95.76,Industrial Part 086,Electronics
+PART057,15,1494,1452,42,97.19,Industrial Part 057,Electrical
+PART006,12,1139,1097,42,96.31,Industrial Part 006,Raw Material
+PART012,8,789,752,37,95.31,Industrial Part 012,Mechanical
+PART068,12,1442,1406,36,97.5,Industrial Part 068,Hydraulics
+PART076,13,1255,1220,35,97.21,Industrial Part 076,Electronics
+PART079,10,1029,996,33,96.79,Industrial Part 079,Electrical
+PART065,9,911,879,32,96.49,Industrial Part 065,Hydraulics
+PART070,8,658,629,29,95.59,Industrial Part 070,Hydraulics
+PART100,10,802,775,27,96.63,Industrial Part 100,Electronics
+PART007,11,837,817,20,97.61,Industrial Part 007,Electronics
+PART087,14,1306,1287,19,98.55,Industrial Part 087,Mechanical
+PART067,11,1039,1021,18,98.27,Industrial Part 067,Hydraulics
+PART030,15,1557,1541,16,98.97,Industrial Part 030,Electronics
+PART088,12,1283,1268,15,98.83,Industrial Part 088,Hydraulics
+PART080,11,1378,1363,15,98.91,Industrial Part 080,Mechanical
+PART028,6,570,556,14,97.54,Industrial Part 028,Electrical
+PART024,11,922,908,14,98.48,Industrial Part 024,Raw Material
+PART047,9,733,719,14,98.09,Industrial Part 047,Mechanical
+PART003,11,1295,1284,11,99.15,Industrial Part 003,Hydraulics
+PART091,4,320,314,6,98.12,Industrial Part 091,Electronics
+PART010,8,805,805,0,100.0,Industrial Part 010,Hydraulics

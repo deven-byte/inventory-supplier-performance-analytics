@@ -1,0 +1,21 @@
+supplier_id,total_due_orders,on_time_orders,in_full_orders,otif_orders,otif_percentage,supplier_name,supplier_tier
+SUP020,33,22,25,18,54.55,Supplier 20,Preferred
+SUP001,31,19,25,15,48.39,Supplier 01,Preferred
+SUP009,25,16,18,12,48.0,Supplier 09,Preferred
+SUP017,15,9,11,7,46.67,Supplier 17,Standard
+SUP012,15,8,12,7,46.67,Supplier 12,Strategic
+SUP006,39,21,30,18,46.15,Supplier 06,Preferred
+SUP015,37,20,30,17,45.95,Supplier 15,Standard
+SUP018,37,19,26,16,43.24,Supplier 18,Standard
+SUP002,17,8,14,7,41.18,Supplier 02,Preferred
+SUP004,34,14,27,13,38.24,Supplier 04,Standard
+SUP003,29,16,17,11,37.93,Supplier 03,Strategic
+SUP008,24,13,16,9,37.5,Supplier 08,Standard
+SUP013,6,4,3,2,33.33,Supplier 13,Strategic
+SUP007,16,8,11,5,31.25,Supplier 07,Preferred
+SUP005,17,9,11,5,29.41,Supplier 05,Standard
+SUP010,14,7,9,4,28.57,Supplier 10,Preferred
+SUP016,13,7,7,3,23.08,Supplier 16,Strategic
+SUP011,23,12,11,5,21.74,Supplier 11,Preferred
+SUP014,14,4,11,3,21.43,Supplier 14,Preferred
+SUP019,24,10,15,5,20.83,Supplier 19,Strategic

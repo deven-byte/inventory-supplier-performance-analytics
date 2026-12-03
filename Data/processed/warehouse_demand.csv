@@ -1,0 +1,5 @@
+warehouse_id,total_orders,total_ordered,total_shipped,unfulfilled_qty,fill_rate
+WH04,311,29405,26470,2935,90.02
+WH03,301,30303,27371,2932,90.32
+WH02,288,27720,24802,2918,89.47
+WH01,300,29366,26487,2879,90.2

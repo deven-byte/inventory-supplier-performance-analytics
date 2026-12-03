@@ -1,0 +1,21 @@
+supplier_id,supplier_name,region,supplier_tier
+SUP001,Supplier 01,West,Preferred
+SUP002,Supplier 02,East,Preferred
+SUP003,Supplier 03,South,Strategic
+SUP004,Supplier 04,North,Standard
+SUP005,Supplier 05,North,Standard
+SUP006,Supplier 06,East,Preferred
+SUP007,Supplier 07,West,Preferred
+SUP008,Supplier 08,South,Standard
+SUP009,Supplier 09,West,Preferred
+SUP010,Supplier 10,West,Preferred
+SUP011,Supplier 11,South,Preferred
+SUP012,Supplier 12,East,Strategic
+SUP013,Supplier 13,South,Strategic
+SUP014,Supplier 14,East,Preferred
+SUP015,Supplier 15,South,Standard
+SUP016,Supplier 16,East,Strategic
+SUP017,Supplier 17,South,Standard
+SUP018,Supplier 18,West,Standard
+SUP019,Supplier 19,East,Strategic
+SUP020,Supplier 20,North,Preferred
